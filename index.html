@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slice & Dice Pizzeria | Premium Italian Craft</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar" id="navbar">
+      <div class="logo">🍕 Slice & Dice</div>
+
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="cart-icon" id="cart-btn">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+      </div>
+    </nav>
+
+    <header id="home" class="hero">
+      <div class="hero-content">
+        <h1>Crafting Perfect Slices Since 1998</h1>
+        <p>
+          Hot, fresh, and loaded with the finest ingredients. Ordered straight
+          to your door.
+        </p>
+        <a href="#menu" class="btn">View Our Menu</a>
+      </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+      <h2 class="section-title">On The Menu</h2>
+
+      <div class="menu-container">
+        <div class="menu-grid">
+          <div
+            class="menu-item"
+            data-id="1"
+            data-name="Classic Margherita"
+            data-price="12.99"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=400&q=80"
+              alt="Margherita"
+            />
+            <h3>Classic Margherita</h3>
+            <p>
+              Fresh mozzarella, san marzano tomatoes, fresh basil, and extra
+              virgin olive oil.
+            </p>
+            <div class="item-footer">
+              <span class="price">$12.99</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          <div
+            class="menu-item"
+            data-id="2"
+            data-name="Pepperoni Feast"
+            data-price="14.99"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=400&q=80"
+              alt="Pepperoni"
+            />
+            <h3>Pepperoni Feast</h3>
+            <p>
+              Double pepperoni, mozzarella cheese, and our signature spicy
+              tomato sauce.
+            </p>
+            <div class="item-footer">
+              <span class="price">$14.99</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          <div
+            class="menu-item"
+            data-id="3"
+            data-name="The Garden Veggie"
+            data-price="13.99"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=400&q=80"
+              alt="Veggie"
+            />
+            <h3>The Garden Veggie</h3>
+            <p>
+              Bell peppers, red onions, mushrooms, black olives, and sweetcorn.
+            </p>
+            <div class="item-footer">
+              <span class="price">$13.99</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="cart-sidebar" id="cart-sidebar">
+          <h3>Your Order</h3>
+          <div class="cart-items" id="cart-items">
+            <p class="empty-msg">Your cart is empty hungry traveler!</p>
+          </div>
+          <div class="cart-total">
+            <h4>
+              Total:
+              <span class="price"
+                >$<span id="cart-total-price">0.00</span></span
+              >
+            </h4>
+            <button class="checkout-btn" id="checkout-btn">Checkout Now</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-content">
+        <h2>Our Pizzeria Story</h2>
+        <p>
+          We believe that great pizza starts from scratch. Our dough is
+          naturally fermented for 48 hours to create a crust that is light,
+          crispy, and full of flavor. We source our tomatoes straight from Italy
+          and work with local farmers for fresh toppings daily.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2>Visit or Contact Us</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <p><i class="fas fa-map-marker-alt"></i> 123 Pizza Beirut,mazraa.</p>
+          <p><i class="fas fa-phone"></i>+961 71351596</p>
+          <p><i class="fas fa-clock"></i> Mon - Sun: 11:00 AM - 11:00 PM</p>
+        </div>
+
+        <form class="contact-form" id="pizza-contact-form">
+          <input type="text" id="form-name" placeholder="Your Name" required />
+          <input
+            type="email"
+            id="form-email"
+            placeholder="Your Email"
+            required
+          />
+          <textarea
+            id="form-message"
+            placeholder="Your Message or Special Request"
+            rows="5"
+            required
+          ></textarea>
+          <button type="submit" class="btn" id="form-submit-btn">
+            Send Message
+          </button>
+
+          <div
+            id="form-success-msg"
+            style="
+              display: none;
+              margin-top: 20px;
+              padding: 25px;
+              border: 1px dashed var(--accent-gold);
+              background: rgba(214, 175, 55, 0.05);
+            "
+          ></div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Slice & Dice Pizzeria. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
